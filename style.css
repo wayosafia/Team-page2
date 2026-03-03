@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #690d69;
+    margin: 0;
+    padding: 20px;
+    
+}
+
+.team-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    
+}
+
+.team-grid {
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 20px 0;
+    
+}
+
+.team-card {
+    background-color: rgb(247, 229, 243);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+    
+    
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit:cover;
+    margin-bottom: 15px;
+    
+}
+
+.role {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.view-profile {
+    text-decoration: none;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 50px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.view-profile:hover {
+    background-color: #0056b3;
+}
+
+.social-link{
+    width: 80px;
+    cursor: pointer;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+    transition: transform 0.2s;
+     border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(70, 5, 59, 0.1);
+    
+}
+  .social-link:hover {
+    transform: translateY(-10px);
+    
+}
+  
+  
+
+
+
